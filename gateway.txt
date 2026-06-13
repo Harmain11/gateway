@@ -1,0 +1,63 @@
+Step 1: Install VS Code
+Download VS Code:
+
+Visit the official VS Code website.
+Download and install the version for your operating system.
+Open VS Code:
+
+Once installed, open VS Code.
+Step 2: Open Your Project in VS Code
+Open your project folder:
+In VS Code, click on File > Open Folder (or use Ctrl+K then Ctrl+O).
+Browse to your project directory and select the folder.
+Step 3: Install Python and Necessary Dependencies
+Open the Terminal in VS Code:
+You can open the integrated terminal by selecting Terminal > New Terminal from the menu or pressing `Ctrl + `` (backtick).
+Install Dependencies:
+In the terminal, ensure you are in the project directory where your manage.py file is located.
+Install the required Python dependencies by running:
+pip install django python-dotenv razorpay
+This will install the following packages:
+Django: Web framework for building your application.
+python-dotenv: To load environment variables from a .env file.
+razorpay: Python SDK to integrate Razorpay API.
+Step 4: Create .env File
+Create the .env File:
+
+In your project directory (where manage.py is), create a file named .env.
+To do this in VS Code:
+Right-click in the file explorer pane (on the left side) in VS Code and select New File.
+Name the file .env and hit Enter.
+Add Razorpay Credentials to the .env File:
+
+Open the .env file in VS Code.
+
+Add the following lines to the file:
+
+RAZORPAY_KEY_ID=your_razorpay_key_id_here
+RAZORPAY_KEY_SECRET=REDACTED_SECRET
+
+Replace the placeholders your_razorpay_key_id_here and your_razorpay_secret_key_here with the actual Razorpay API keys.
+
+Example:
+RAZORPAY_KEY_ID=rzp_test_1234567890abcdef
+RAZORPAY_KEY_SECRET=REDACTED_SECRET
+Save the .env File:
+
+After editing, save the .env file by pressing Ctrl+S (Windows/Linux) or Cmd+S (macOS).
+
+Step 5: Run the Django Development Server
+Open the Terminal in VS Code:
+
+If it’s not already open, click on Terminal > New Terminal to open the integrated terminal.
+Run the Django Development Server:
+
+In the terminal, run the following command to start the server:
+
+python manage.py runserver
+
+This will start the Django development server, and you can access your project at http://127.0.0.1:8000/ in your browser.
+Verify the Server is Running:
+
+Open your browser and navigate to http://127.0.0.1:8000/.
+If everything is set up correctly, you should see your Django project running.
